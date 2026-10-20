@@ -1,6 +1,6 @@
 # Hi, I'm Bharath 👋
 
-📍 **India** | 📱 **Senior Android Engineer** | 🤖 **AI-aware mobile builder**
+📍 **India** | 📱 **Android Engineer** | 🤖 **AI-aware mobile builder**
 
 I build production Android apps and developer tools around **Kotlin, Jetpack Compose, and AI-assisted engineering**.
 
