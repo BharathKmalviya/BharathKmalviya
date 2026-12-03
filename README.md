@@ -45,3 +45,6 @@ Open to **Senior Android / Mobile Engineering** opportunities where I can own fe
 ---
 
 > Build useful things. Keep the architecture clean. Ship.
+
+
+[![@BharathKmalviya's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=BharathKmalviya&theme=0)](https://git-wrapped.com/2026/BharathKmalviya)
